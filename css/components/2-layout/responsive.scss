@@ -1,0 +1,84 @@
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+//   @include hero-lg-xlg;
+}
+// 930px
+@include md-lg {
+//   @include hero-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 37px;
+    line-height: 43px;
+  }
+  h2 {
+    font-size: 35px;
+    line-height: 41px;
+  }
+  h3 {
+    font-size: 18px;
+    line-height: 24px;
+  }
+  h4 {
+    font-size: 16px;
+    line-height: 19px;
+  }
+  p {
+    &.big {
+      font-size: 18px;
+      line-height: 21px;
+    }
+  }
+  .button {
+    font-size: 16px;
+    line-height: 100%;
+    padding: 14px 20px;
+  }
+  @include form-sm-md;
+  @include success-sm-md;
+  @include info-sm-md;
+  @include footer-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  .input {
+    &__outer {
+      width: 100% !important;
+      margin: 0 0 24px 0;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+  .radio {
+    width: 100% !important;
+    margin: 0 0 24px 0;
+    &:last-child {
+      margin: 0;
+    }
+  }
+  @include form-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  @include welcome-xsm-sm;
+  @include form-xsm-sm;
+  @include success-xsm-sm;
+  @include info-xsm-sm;
+  @include footer-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+//   @include hero-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include hero-xxxsm-xxsm;
+}

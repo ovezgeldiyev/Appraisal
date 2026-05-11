@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Customizer</title>
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <main class="main">
+      <!-- info start
+    =========================================== -->
+      <div class="info">
+        <div class="auto__container">
+          <div class="info__inner">
+            <div class="infoTop">
+              <div class="infoTop__col">
+                <h3>Already have photos of your vehicle?</h3>
+                <p>
+                  Upload them quickly and easily in bulk from your camera
+                  gallery now or alternatively follow the process below.
+                </p>
+                <button type="button" class="button secondary">
+                  <input type="file" />
+                  Upload Photos
+                </button>
+              </div>
+              <div class="infoTop__col">
+                <h3>Damage (important)</h3>
+                <p>
+                  If there is any damage to the vehicle, you must provide photos
+                </p>
+                <button
+                  type="button"
+                  class="button secondary"
+                  id="takePhotosBtn"
+                >
+                  <input type="file" />
+                  Take Photos
+                </button>
+              </div>
+            </div>
+            <div class="infoContent">
+              <div class="infoContent__title">
+                <h3>Exterior (0/7)</h3>
+                <p>Please provide the following exterior photos</p>
+              </div>
+              <div class="infoContent__row">
+                <div class="part-item" data-part="front-driver-corner">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/exterior/1.png"
+                      class="part-placeholder"
+                      alt="Front driver corner"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Front driver corner
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+                <div class="part-item" data-part="front-passanger-corner">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/exterior/2.png"
+                      class="part-placeholder"
+                      alt=" Front passenger corner"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Front passenger corner
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+                <div class="part-item" data-part="passenger-side">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/exterior/3.png"
+                      class="part-placeholder"
+                      alt="Passenger side"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Passenger side
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+                <div class="part-item" data-part="passenger-rear-corner">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/exterior/4.png"
+                      class="part-placeholder"
+                      alt="Passenger rear corner"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Passenger rear corner
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+                <div class="part-item" data-part="rear-driver-corner">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/exterior/5.png"
+                      class="part-placeholder"
+                      alt="Rear driver corner"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Rear driver corner
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+                <div class="part-item" data-part="driver-side">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/exterior/6.png"
+                      class="part-placeholder"
+                      alt="Driver side"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Driver side
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+                <div class="part-item" data-part="boot">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/exterior/7.png"
+                      class="part-placeholder"
+                      alt="Boot"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Luggage
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+              </div>
+            </div>
+            <div class="infoContent">
+              <div class="infoContent__title">
+                <h3>Wheels (0/4)</h3>
+                <p>Please provide a minimum of one photo</p>
+              </div>
+              <div class="infoContent__row">
+                <div class="part-item" data-part="front-driver-wheel">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/wheels/1.png"
+                      class="part-placeholder"
+                      alt="Front drivers wheel"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Front drivers wheel
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+                <div class="part-item" data-part="rear-driver-wheel">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/wheels/1.png"
+                      class="part-placeholder"
+                      alt="Rear drivers wheel"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Rear drivers wheel
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+                <div class="part-item" data-part="rear-passanger-wheel">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/wheels/1.png"
+                      class="part-placeholder"
+                      alt="Rear passenger wheel"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Rear passenger wheel
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+                <div class="part-item" data-part="front-passanger-wheel">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/wheels/1.png"
+                      class="part-placeholder"
+                      alt="Front passenger wheel"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Front passenger wheel
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+              </div>
+            </div>
+            <div class="infoContent">
+              <div class="infoContent__title">
+                <h3>Interior (0/4)</h3>
+                <p>Please provide the following interior photos</p>
+              </div>
+              <div class="infoContent__row">
+                <div class="part-item" data-part="dashboard">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/interior/1.png"
+                      class="part-placeholder"
+                      alt="dashboard"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Dashboard instruments (engine running)
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+                <div class="part-item" data-part="front-seats">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/interior/2.png"
+                      class="part-placeholder"
+                      alt="Front seats"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Front seats
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+                <div class="part-item" data-part="back-seats">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/interior/3.png"
+                      class="part-placeholder"
+                      alt="Back seats"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Back seats
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+                <div class="part-item" data-part="boot-interior">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/interior/4.png"
+                      class="part-placeholder"
+                      alt="Boot interior"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    Boot interior
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+              </div>
+            </div>
+            <div class="infoContent">
+              <div class="infoContent__title">
+                <h3>Documents (0/1)</h3>
+                <p>This is optional</p>
+              </div>
+              <div class="infoContent__row">
+                <div class="part-item" data-part="document">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/document.png"
+                      class="part-placeholder"
+                      alt="V5 cover page"
+                    />
+                    <img
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    />
+                  </div>
+                  <p>
+                    <span>
+                      <img src="./images/icons/info.svg" alt="" />
+                    </span>
+                    V5 cover page
+                  </p>
+                  <button class="capture-btn"></button>
+                </div>
+              </div>
+            </div>
+            <div class="infoContent">
+              <div class="infoContent__title">
+                <h3>Record a video (0/1)</h3>
+                <p>If you are feeling adventurous!</p>
+              </div>
+              <div class="infoContent__row">
+                <div class="part-item" data-part="video">
+                  <div class="part-image-container">
+                    <img
+                      src="./images/video.png"
+                      class="part-placeholder"
+                      alt="V5 cover page"
+                    />
+
+                    <video
+                      src=""
+                      class="part-custom-image"
+                      style="display: none"
+                    ></video>
+                  </div>
+                  <p>Vehicle walkaround</p>
+                  <button class="capture-btn"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- info end
+    =========================================== -->
+      <!-- footer start
+    =========================================== -->
+      <footer class="footer">
+        <div class="auto__container">
+          <div class="footer__inner">
+            <div class="footer__inner-row">
+              <div class="footer__inner-copy">
+                <p>Powered by DACX @ 2025</p>
+              </div>
+              <div class="footer__inner-buttons">
+                <a href="#" class="button primary"> Finish And Upload</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!-- footer end
+    =========================================== -->
+    </main>
+    <div class="camera-modal" style="display: none">
+      <div class="camera-modal-content">
+        <span class="close-modal">&times;</span>
+
+        <video id="camera-preview" autoplay playsinline></video>
+
+        <canvas id="photo-canvas" style="display: none"></canvas>
+
+        <div id="photo-preview-container" style="display: none">
+          <img id="photo-preview" />
+        </div>
+
+        <div class="camera-controls">
+          <button id="take-photo" class="button primary">Take Photo</button>
+
+          <!-- 👉 ADD THESE BUTTONS RIGHT HERE: -->
+          <button id="start-recording" class="button primary" style="display: none">
+            Start Recording
+          </button>
+          <button id="stop-recording" class="button secondary" style="display: none">
+            Stop Recording
+          </button>
+          <!-- 👈 -->
+
+          <button id="retake-photo">Retake</button>
+          <button id="use-photo">Use</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
